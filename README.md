@@ -22,11 +22,13 @@ A projekt egy hallgatói mobilprogramozás / képfeldolgozás / mesterséges int
 3. [A választott MI-modell és indoklása](#-a-választott-mi-modell-és-indoklása)
 4. [Technológiai stack](#-technológiai-stack)
 5. [Adathalmazok és betanítás](#-adathalmazok-és-betanítás)
-6. [Projektstruktúra](#-projektstruktúra)
-7. [Telepítés és futtatás](#-telepítés-és-futtatás)
-8. [Korlátok és ismert problémák](#-korlátok-és-ismert-problémák)
-9. [Jövőbeli fejlesztési lehetőségek](#-jövőbeli-fejlesztési-lehetőségek)
-10. [Hivatkozások](#-hivatkozások)
+6. [Eredmények](#-eredmények-aktuális-modell)
+7. [Projektstruktúra](#-projektstruktúra)
+8. [Telepítés és futtatás](#-telepítés-és-futtatás)
+9. [Korlátok és ismert problémák](#-korlátok-és-ismert-problémák)
+10. [Jövőbeli fejlesztési lehetőségek](#-jövőbeli-fejlesztési-lehetőségek)
+11. [Csapat](#-csapat)
+12. [Hivatkozások](#-hivatkozások)
 
 ---
 
@@ -314,6 +316,7 @@ StarConstellation/
 │       │   │   └── constellations.json         # csillagkép-sablonok (pontok + vonalak)
 │       │   └── res/                            # layout, magyar szövegek, téma, ikonok
 │       └── test/                               # JVM egységtesztek (renderer, illesztés, predikció)
+├── docs/Csillagkep_bemutato.pptx              # Projektbemutató (PowerPoint)
 ├── training/                                   # Modell tanítása (Python)
 │   ├── constellation_ml/
 │   │   ├── catalog.py                          # csillagképek valódi RA/Dec adatai + vetítés
@@ -443,6 +446,18 @@ Az emulátor „kamerája” egy virtuális 3D szoba – ezen az app helyesen je
 - ☁️ **Fényszennyezés- és felhőzet-előrejelzés** API integrálása („ma este jó-e az ég?”).
 - 🧩 **Jetpack Compose** alapú, modernebb UI és ARCore-os térbeli rögzítés.
 - 📈 **Folyamatos tanulás** – a felhasználók által megerősített (anonim) képekből bővülő adathalmaz.
+
+---
+
+## 👥 Csapat
+
+| Név |
+|---|
+| Herman István János |
+| Izsó Krisztina |
+| Kövesdi Attila |
+
+📊 A projekt bemutatója (12 dia, magyarul, előadói jegyzetekkel): [`docs/Csillagkep_bemutato.pptx`](docs/Csillagkep_bemutato.pptx)
 
 ---
 
