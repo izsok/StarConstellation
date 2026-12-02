@@ -1,0 +1,25 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.cxx/
+
+# Python
+training/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+training/data/
+training/models/*
+!training/models/.gitkeep
+
+# Secrets
+kaggle.json
+.env
+
+# Kotlin compiler daemon logs
+.kotlin/

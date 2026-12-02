@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Csillagkép-kereső</string>
+    <string name="status_starting">Indítás…</string>
+    <string name="status_point_at_sky">Irányítsd a kamerát a csillagos égre ✨</string>
+    <string name="status_processing">Feldolgozás…</string>
+    <string name="status_found">%1$s · %2$d%% · %3$d csillag · %4$d ms</string>
+    <string name="status_not_night_sky">A kép túl világos – ez nem éjszakai égbolt 🌙</string>
+    <string name="status_no_fit">Valószínűleg %1$s, de a csillagok nem illeszthetők a mintára</string>
+    <string name="status_unknown">Nem ismerhető fel csillagkép (%1$d csillag)</string>
+    <string name="status_too_few_stars">Túl kevés csillag (%1$d) – próbáld sötétebb égen vagy kisebb küszöbbel</string>
+    <string name="status_no_camera_permission">Kamera-engedély nélkül csak a Fotó mód használható.</string>
+    <string name="status_camera_failed">A kamera nem indítható.</string>
+    <string name="status_opencv_failed">Az OpenCV nem tölthető be.</string>
+    <string name="status_model_failed">A modell nem tölthető be: %1$s</string>
+    <string name="overlay_label">%1$s · %2$d%%</string>
+    <string name="threshold_auto">Érzékenység: automatikus</string>
+    <string name="threshold_value">Küszöb: %1$d</string>
+    <string name="mode_live">Élő kamera</string>
+    <string name="mode_photo">Fotó</string>
+    <string name="night_mode">Éjszakai mód</string>
+    <string name="save">Pillanatkép mentése</string>
+    <string name="save_ok">Mentve a Képek/CsillagkepKereso mappába</string>
+    <string name="save_failed">A mentés nem sikerült</string>
+    <string name="photo_failed">A kép nem nyitható meg</string>
+    <string name="photo_description">Kiválasztott égboltfotó</string>
+</resources>

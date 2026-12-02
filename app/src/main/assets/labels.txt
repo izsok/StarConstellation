@@ -1,0 +1,5 @@
+orion
+ursa_major
+cassiopeia
+sagittarius
+none

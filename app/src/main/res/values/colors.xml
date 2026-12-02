@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sky_black">#FF05070D</color>
+    <color name="panel">#FF0E1422</color>
+    <color name="scrim">#99000000</color>
+    <color name="text_primary">#FFE3E8F4</color>
+    <color name="accent">#FFFFD54F</color>
+    <color name="night_red">#FFFF5252</color>
+    <color name="night_filter">#40B71C1C</color>
+</resources>
