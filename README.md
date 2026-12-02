@@ -39,8 +39,9 @@ A projekt egy hallgatói mobilprogramozás / képfeldolgozás / mesterséges int
 - ✏️ **AR-szerű rajzolás** – a felismert csillagkép vonalainak és nevének ráillesztése a detektált csillagokra, az élő kép fölé rajzolva.
 - 📊 **Bizonyossági szint megjelenítése** – a modell top-1 predikciója százalékos értékkel, a detektált csillagok számával és a feldolgozási idővel.
 - 🌙 **Éjszakai mód** – sötét, piros árnyalatú felület, hogy ne rontsa a szem sötéthez szokását.
+- 📱 **iOS-stílusú felület** – a Kamera alkalmazás mintájára: teljes képernyős kép, áttetsző „pill” az eredménnyel, sárga ÉLŐ · FOTÓ módváltó, fehér exponálógomb villanással, kerek galéria- és éjszakai gomb, expozíció-csúszkára emlékeztető érzékenység-állító, haptikus visszajelzés és iOS sötét mód színpaletta.
 - 🎚️ **Állítható érzékenység** – automatikus küszöb, vagy csúszkával kézzel állítható threshold-érték különböző fényszennyezettségű égboltokhoz.
-- 💾 **Pillanatkép mentése** – a kirajzolt csillagképes kép elmenthető a galériába.
+- 💾 **Pillanatkép mentése** – az exponálógombbal a kirajzolt csillagképes kép a galériába menthető.
 
 **Támogatott csillagképek (első verzió):**
 

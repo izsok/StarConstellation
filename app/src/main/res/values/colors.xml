@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="sky_black">#FF05070D</color>
-    <color name="panel">#FF0E1422</color>
-    <color name="scrim">#99000000</color>
-    <color name="text_primary">#FFE3E8F4</color>
-    <color name="accent">#FFFFD54F</color>
-    <color name="night_red">#FFFF5252</color>
+    <!-- iOS dark-mode system palette -->
+    <color name="ios_yellow">#FFFFD60A</color>
+    <color name="ios_blue">#FF0A84FF</color>
+    <color name="ios_red">#FFFF453A</color>
+    <color name="ios_green">#FF30D158</color>
+    <color name="label">#FFFFFFFF</color>
+    <color name="label_secondary">#99EBEBF5</color>
+    <color name="label_tertiary">#4DEBEBF5</color>
+    <!-- "Thin material" approximation: translucent dark fill + hairline border -->
+    <color name="material_fill">#A61C1C1E</color>
+    <color name="material_fill_pressed">#D92C2C2E</color>
+    <color name="hairline">#29FFFFFF</color>
+    <color name="sky_black">#FF000000</color>
+    <color name="scrim_top">#99000000</color>
+    <color name="scrim_bottom">#D9000000</color>
+    <color name="night_red">#FFFF453A</color>
     <color name="night_filter">#40B71C1C</color>
 </resources>

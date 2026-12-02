@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- soft shadow -->
+    <item android:top="1dp">
+        <shape android:shape="oval"><solid android:color="#40000000" /><size android:width="22dp" android:height="22dp" /></shape>
+    </item>
+    <item android:bottom="1dp">
+        <shape android:shape="oval"><solid android:color="@color/label" /><size android:width="22dp" android:height="22dp" /></shape>
+    </item>
+</layer-list>
